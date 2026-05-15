@@ -1,0 +1,14 @@
+Code Requirements:
+
+-Swerve Subsystem
+    ->Drive 
+
+-Intake Subsystem
+    ->Deployment (pulling in and pushing out the roller)
+    ->Intake (rotating the roller)
+
+-Spindexer Subsystem
+    ->Spin (spin the spindexer)
+
+-Shooter Subsystem
+    ->
